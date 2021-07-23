@@ -1,0 +1,1 @@
+This will contain the brief ideas, and pointers about what I learn through the training
